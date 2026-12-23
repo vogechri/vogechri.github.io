@@ -29,6 +29,9 @@
     .venue-tag span { font-weight: 400; font-size: 0.85rem; color: #566; }
     .title { font-weight: 700; font-size: 1.02rem; }
     .award { color: #c0392b; font-weight: 700; }
+    .news { padding-left: 20px; }
+    .news li { margin-bottom: 6px; }
+    .pub video { display: block; width: 100%; max-width: 460px; height: auto; margin-top: 12px; border-radius: 6px; }
     footer { margin-top: 40px; font-size: 0.8rem; color: #888; text-align: right; }
     @media (max-width: 640px) {
       .intro { grid-template-columns: 1fr; }
@@ -70,6 +73,14 @@
     </div>
   </div>
 
+  <h2>News</h2>
+  <ul class="news">
+    <li><a href="#dmap">DMap</a> has been accepted to <strong>ICLR 2027</strong>!
+      The <a href="https://arxiv.org/abs/2612.35478">paper</a>,
+      <a href="https://github.com/cvg/dmap">code</a>, and <a href="#dmap-video">demo video</a> are available.</li>
+    <li><a href="#imloc">ImLoc</a> has been accepted to <strong>3DV 2027</strong>!</li>
+  </ul>
+
   <h2>Education</h2>
       <div class="edu">
         <img src="images/logo_eth.png" alt="ETH Zurich">
@@ -89,6 +100,19 @@
       </div>
 
   <h2>Publications</h2>
+      <div class="pub" id="dmap">
+        <img class="thumb" src="images/dmap.jpg" alt="DMap dense 3D reconstruction and bundle adjustment demo" loading="lazy">
+        <div>
+          <a class="title" href="https://arxiv.org/abs/2612.35478">DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</a><br>
+          Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, <strong>Christoph Vogel</strong>, Sunghwan Hong, Marc Pollefeys<br>
+          <em>ICLR</em>, 2027 &nbsp;<strong>Accepted</strong><br>
+          <a href="https://arxiv.org/abs/2612.35478">paper</a> | <a href="https://arxiv.org/pdf/2612.35478">PDF</a> | <a href="https://dmap.observer/">project page</a> | <a href="https://github.com/cvg/dmap">code</a> | <a href="launch_video_r21_phone.mp4">video</a>
+          <video id="dmap-video" controls playsinline preload="none" poster="images/dmap.jpg" width="1080" height="1080" aria-label="DMap reconstruction demo">
+            <source src="launch_video_r21_phone.mp4" type="video/mp4">
+            <a href="launch_video_r21_phone.mp4">Watch the DMap demo video</a>.
+          </video>
+        </div>
+      </div>
       <div class="pub">
         <img class="thumb" src="images/cfg_ti2i.jpg" alt="Rethinking Classifier-Free Guidance for TI2I Flow Matching" loading="lazy">
         <div>
@@ -98,12 +122,12 @@
           <a href="https://arxiv.org/abs/2610.21550">paper</a> | <a href="https://arxiv.org/pdf/2610.21550">PDF</a>
         </div>
       </div>
-      <div class="pub">
+      <div class="pub" id="imloc">
         <img class="thumb" src="images/imloc.jpg" alt="ImLoc: Revisiting Visual Localization with Image-based Representation" loading="lazy">
         <div>
           <a class="title" href="https://arxiv.org/abs/2601.04185">ImLoc: Revisiting Visual Localization with Image-based Representation</a><br>
           Xudong Jiang, Fangjinhua Wang, Silvano Galliani, <strong>Christoph Vogel</strong>, Marc Pollefeys<br>
-          <em>arXiv preprint</em>, 2026<br>
+          <em>3DV</em>, 2027 &nbsp;<strong>Accepted</strong><br>
           <a href="https://arxiv.org/abs/2601.04185">paper</a>
         </div>
       </div>
