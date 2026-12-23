@@ -28,6 +28,7 @@
                  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 0.95rem; }
     .venue-tag span { font-weight: 400; font-size: 0.85rem; color: #566; }
     .title { font-weight: 700; font-size: 1.02rem; }
+    .project-link { display: inline-block; padding: 3px 10px; border-radius: 6px; background: #eef3f9; font-weight: 700; }
     .award { color: #c0392b; font-weight: 700; }
     .news { padding-left: 20px; }
     .news li { margin-bottom: 6px; }
@@ -76,6 +77,7 @@
   <h2>News</h2>
   <ul class="news">
     <li><a href="#dmap">DMap</a> has been accepted to <strong>ICLR 2027</strong>!
+      Explore the <strong><a href="https://dmap.observer/">DMap project page</a></strong> for results and demos.
       The <a href="https://arxiv.org/abs/2612.35478">paper</a>,
       <a href="https://github.com/cvg/dmap">code</a>, and <a href="#dmap-video">demo video</a> are available.</li>
     <li><a href="#imloc">ImLoc</a> has been accepted to <strong>3DV 2027</strong>!</li>
@@ -103,10 +105,10 @@
       <div class="pub" id="dmap">
         <img class="thumb" src="images/dmap.jpg" alt="DMap paper teaser: dense 3D reconstruction of ruins with estimated camera poses" loading="lazy">
         <div>
-          <a class="title" href="https://arxiv.org/abs/2612.35478">DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</a><br>
+          <a class="title" href="https://dmap.observer/">DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</a><br>
           Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, <strong>Christoph Vogel</strong>, Sunghwan Hong, Marc Pollefeys<br>
           <em>ICLR</em>, 2027 &nbsp;<strong>Accepted</strong><br>
-          <a href="https://arxiv.org/abs/2612.35478">paper</a> | <a href="https://arxiv.org/pdf/2612.35478">PDF</a> | <a href="https://dmap.observer/">project page</a> | <a href="https://github.com/cvg/dmap">code</a> | <a href="launch_video_r21_phone.mp4">video</a>
+          <a class="project-link" href="https://dmap.observer/">Explore project page</a> | <a href="https://arxiv.org/abs/2612.35478">paper</a> | <a href="https://arxiv.org/pdf/2612.35478">PDF</a> | <a href="https://github.com/cvg/dmap">code</a> | <a href="launch_video_r21_phone.mp4">video</a>
           <video id="dmap-video" controls playsinline preload="none" poster="images/dmap.jpg" width="1080" height="1080" aria-label="DMap reconstruction demo">
             <source src="launch_video_r21_phone.mp4" type="video/mp4">
             <a href="launch_video_r21_phone.mp4">Watch the DMap demo video</a>.
