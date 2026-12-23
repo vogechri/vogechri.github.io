@@ -24,4 +24,5 @@ Static, single-file homepage (`index.html`), no build step.
 - Profile photo: `images/photo.jpg` is shown by default; `images/photo_hover.jpg` fades in on mouse-over.
   Replace either file (square images work best) to change them.
 - The DMap demo uses `launch_video_r21_phone.mp4` with `images/dmap.jpg` as its poster and publication thumbnail.
+  The image is the reconstruction teaser from Figure 1 of the [DMap paper](https://arxiv.org/abs/2612.35478).
   The player loads the video only when requested. Include both files when publishing.
